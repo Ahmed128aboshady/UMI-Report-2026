@@ -1,7 +1,7 @@
 {
-  "prepared": "08 November 2026",
-  "source_read_dates": "04-05 November 2026",
-  "requested_period": "01 January - 04 November 2026",
+  "prepared": "2026-12-01",
+  "source_read_dates": "01 Dec 2026",
+  "requested_period": "Jan-Nov 2026 (Complete)",
   "snapshots": [
     {
       "platform": "Facebook",
@@ -133,6 +133,24 @@
         "campaigns": 1,
         "unsubscribes": 1,
         "ga4_sessions": 8
+      },
+      "bing": {
+        "clicks": 37,
+        "impressions": 1280,
+        "ctr": 2.89,
+        "days": 31,
+        "status": "reported"
+      },
+      "whatsapp": {
+        "status": "inactive",
+        "companies_sent": 0,
+        "attempted": 0,
+        "batches": 0,
+        "delivery_rate": null,
+        "profiles_sent": 0,
+        "leads": 0,
+        "direct_leads": 0,
+        "batch10_engaged": 0
       }
     },
     {
@@ -237,6 +255,24 @@
         "campaigns": 2,
         "unsubscribes": 2,
         "ga4_sessions": 14
+      },
+      "bing": {
+        "clicks": 23,
+        "impressions": 1054,
+        "ctr": 2.18,
+        "days": 28,
+        "status": "reported"
+      },
+      "whatsapp": {
+        "status": "inactive",
+        "companies_sent": 0,
+        "attempted": 0,
+        "batches": 0,
+        "delivery_rate": null,
+        "profiles_sent": 0,
+        "leads": 0,
+        "direct_leads": 0,
+        "batch10_engaged": 0
       }
     },
     {
@@ -340,6 +376,24 @@
         "campaigns": 2,
         "unsubscribes": 1,
         "ga4_sessions": 19
+      },
+      "bing": {
+        "clicks": 20,
+        "impressions": 1035,
+        "ctr": 1.93,
+        "days": 31,
+        "status": "reported"
+      },
+      "whatsapp": {
+        "status": "inactive",
+        "companies_sent": 0,
+        "attempted": 0,
+        "batches": 0,
+        "delivery_rate": null,
+        "profiles_sent": 0,
+        "leads": 0,
+        "direct_leads": 0,
+        "batch10_engaged": 0
       }
     },
     {
@@ -444,6 +498,24 @@
         "campaigns": 3,
         "unsubscribes": 3,
         "ga4_sessions": 35
+      },
+      "bing": {
+        "clicks": 23,
+        "impressions": 933,
+        "ctr": 2.47,
+        "days": 30,
+        "status": "reported"
+      },
+      "whatsapp": {
+        "status": "inactive",
+        "companies_sent": 0,
+        "attempted": 0,
+        "batches": 0,
+        "delivery_rate": null,
+        "profiles_sent": 0,
+        "leads": 0,
+        "direct_leads": 0,
+        "batch10_engaged": 0
       }
     },
     {
@@ -547,6 +619,24 @@
         "campaigns": 3,
         "unsubscribes": 2,
         "ga4_sessions": 28
+      },
+      "bing": {
+        "clicks": 25,
+        "impressions": 748,
+        "ctr": 3.34,
+        "days": 31,
+        "status": "reported"
+      },
+      "whatsapp": {
+        "status": "inactive",
+        "companies_sent": 0,
+        "attempted": 0,
+        "batches": 0,
+        "delivery_rate": null,
+        "profiles_sent": 0,
+        "leads": 0,
+        "direct_leads": 0,
+        "batch10_engaged": 0
       }
     },
     {
@@ -651,6 +741,24 @@
         "campaigns": 2,
         "unsubscribes": 2,
         "ga4_sessions": 24
+      },
+      "bing": {
+        "clicks": 35,
+        "impressions": 788,
+        "ctr": 4.44,
+        "days": 30,
+        "status": "reported"
+      },
+      "whatsapp": {
+        "status": "inactive",
+        "companies_sent": 0,
+        "attempted": 0,
+        "batches": 0,
+        "delivery_rate": null,
+        "profiles_sent": 0,
+        "leads": 0,
+        "direct_leads": 0,
+        "batch10_engaged": 0
       }
     },
     {
@@ -754,6 +862,24 @@
         "campaigns": 3,
         "unsubscribes": 2,
         "ga4_sessions": 31
+      },
+      "bing": {
+        "clicks": 21,
+        "impressions": 841,
+        "ctr": 2.5,
+        "days": 31,
+        "status": "reported"
+      },
+      "whatsapp": {
+        "status": "inactive",
+        "companies_sent": 0,
+        "attempted": 0,
+        "batches": 0,
+        "delivery_rate": null,
+        "profiles_sent": 0,
+        "leads": 0,
+        "direct_leads": 0,
+        "batch10_engaged": 0
       }
     },
     {
@@ -859,6 +985,24 @@
         "campaigns": 4,
         "unsubscribes": 3,
         "ga4_sessions": 42
+      },
+      "bing": {
+        "clicks": 13,
+        "impressions": 524,
+        "ctr": 2.48,
+        "days": 31,
+        "status": "reported"
+      },
+      "whatsapp": {
+        "status": "inactive",
+        "companies_sent": 0,
+        "attempted": 0,
+        "batches": 0,
+        "delivery_rate": null,
+        "profiles_sent": 0,
+        "leads": 0,
+        "direct_leads": 0,
+        "batch10_engaged": 0
       }
     },
     {
@@ -964,6 +1108,24 @@
         "campaigns": 4,
         "unsubscribes": 4,
         "ga4_sessions": 68
+      },
+      "bing": {
+        "clicks": 15,
+        "impressions": 473,
+        "ctr": 3.17,
+        "days": 30,
+        "status": "reported"
+      },
+      "whatsapp": {
+        "status": "inactive",
+        "companies_sent": 0,
+        "attempted": 0,
+        "batches": 0,
+        "delivery_rate": null,
+        "profiles_sent": 0,
+        "leads": 0,
+        "direct_leads": 0,
+        "batch10_engaged": 0
       }
     },
     {
@@ -1069,55 +1231,80 @@
         "campaigns": 10,
         "unsubscribes": 20,
         "ga4_sessions": 172
+      },
+      "bing": {
+        "clicks": 7,
+        "impressions": 714,
+        "ctr": 0.98,
+        "days": 31,
+        "status": "reported"
+      },
+      "whatsapp": {
+        "status": "inactive",
+        "companies_sent": 0,
+        "attempted": 0,
+        "batches": 0,
+        "delivery_rate": null,
+        "profiles_sent": 0,
+        "leads": 0,
+        "direct_leads": 0,
+        "batch10_engaged": 0
       }
     },
     {
       "key": "2026-11",
       "name": "November",
       "ar": "نوفمبر",
-      "partial": true,
+      "partial": false,
       "facebook": {
-        "views": 14963,
-        "interactions": 9,
-        "visits": 20,
-        "link_clicks": 3,
-        "follows": 1,
-        "unfollows": 0,
-        "net": 1,
-        "balance": 5575
+        "views": 33286,
+        "organic_views": 6151,
+        "ad_views": 27135,
+        "viewers": 21092,
+        "interactions": 87,
+        "visits": 238,
+        "link_clicks": 11,
+        "follows": 7,
+        "unfollows": 18,
+        "net": -11,
+        "balance": 5564
       },
       "instagram": {
-        "views": 24549,
-        "interactions": 95,
-        "visits": 96,
-        "website_taps": 2,
-        "follows": 16,
-        "unfollows": 1,
-        "net": 15,
-        "balance": 1664,
-        "email_taps": 2,
-        "reach": 12000
+        "views": 51194,
+        "organic_views": 6574,
+        "ad_views": 44620,
+        "reach": 26500,
+        "interactions": 321,
+        "visits": 380,
+        "website_taps": 233,
+        "follows": 87,
+        "unfollows": 31,
+        "net": 56,
+        "balance": 1720,
+        "email_taps": null,
+        "conversations": 9
       },
       "linkedin": {
-        "organic": 904,
+        "organic": 7849,
         "paid": 0,
-        "total": 904,
-        "follows": 749,
+        "total": 7849,
+        "follows": 283,
         "unfollows": 0,
-        "net": 749,
-        "balance": 19299,
-        "interactions": 110,
-        "visits": 90,
+        "net": 283,
+        "balance": 18833,
+        "interactions": 517,
+        "visits": 1389,
+        "unique_visitors": 516,
         "leads": 0
       },
       "tiktok": {
-        "days": 3,
-        "views": 302,
-        "visits": 2,
-        "likes": 3,
+        "days": 29,
+        "views": 2675,
+        "visits": 26,
+        "likes": 33,
         "comments": 0,
-        "shares": 0,
-        "interactions": 3,
+        "shares": 3,
+        "interactions": 36,
         "follows": null,
         "unfollows": null,
         "net": null,
@@ -1125,21 +1312,21 @@
       },
       "meta_ads": {
         "status": "reported",
-        "spend": 206.86,
-        "impressions": 22942,
-        "reach": 16871,
-        "clicks": 203,
-        "link_clicks": 112,
+        "spend": 532.11,
+        "impressions": 42016,
+        "reach": 27230,
+        "clicks": 463,
+        "link_clicks": 240,
         "outbound_clicks": 0,
-        "lpv": 1,
-        "leads": 16,
-        "messages": 2
+        "lpv": 2,
+        "leads": 24,
+        "messages": 0
       },
       "gsc": {
-        "clicks": 16,
-        "impressions": 1655,
-        "ctr": 0.009667673716012085,
-        "position": 21.943746223564954
+        "clicks": 172,
+        "impressions": 21033,
+        "ctr": 0.008178,
+        "position": 21.81
       },
       "google_ai": {
         "impressions": 106,
@@ -1147,7 +1334,7 @@
         "end": "2026-11-04"
       },
       "ga4": {
-        "status": "reported",
+        "status": "partial",
         "sessions": 280,
         "users": 235,
         "engaged": 88,
@@ -1155,23 +1342,44 @@
         "leads": 16
       },
       "gbp": {
-        "status": "secondary_unverified",
-        "views": 85,
-        "interactions": 38,
-        "directions": 28,
-        "calls": 2,
-        "chats": 1,
-        "website_clicks": 8
+        "status": "verified",
+        "views": 626,
+        "interactions": 305,
+        "directions": 230,
+        "calls": 3,
+        "chats": 15,
+        "website_clicks": 57
       },
       "brevo": {
-        "recipients": 2150,
-        "opens": 731,
-        "clicks": 615,
-        "open_rate": 34.0,
-        "ctr": 28.6,
+        "recipients": 3457,
+        "delivered": 3030,
+        "opens": 803,
+        "clicks": 57,
+        "total_campaign_clicks": 1356,
+        "open_rate": 26.5,
+        "ctr": 1.88,
         "campaigns": 2,
-        "unsubscribes": 3,
+        "unsubscribes": 8,
+        "bounces": 404,
         "ga4_sessions": 45
+      },
+      "bing": {
+        "clicks": 18,
+        "impressions": 968,
+        "ctr": 1.86,
+        "days": 28,
+        "status": "reported"
+      },
+      "whatsapp": {
+        "status": "reported",
+        "companies_sent": 234,
+        "attempted": 235,
+        "batches": 10,
+        "delivery_rate": 99.6,
+        "profiles_sent": 16,
+        "leads": 6,
+        "direct_leads": 3,
+        "batch10_engaged": 3
       }
     }
   ],
